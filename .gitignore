@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+frontend/dist/
+frontend/build/
+
+# Env
+.env
+*.local
+
+# Data
+data/app.db
+data/chroma/
+data/uploads/
+data/uploads_test/
+backend/app/ai/models/*.onnx
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
