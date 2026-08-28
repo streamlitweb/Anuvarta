@@ -18,7 +18,6 @@ data/app.db
 data/chroma/
 data/uploads/
 data/uploads_test/
-backend/app/ai/models/*.onnx
 
 # IDE
 .vscode/
