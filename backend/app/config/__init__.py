@@ -18,7 +18,11 @@ class Config:
 
     TURSO_AUTH_TOKEN = os.environ.get("TURSO_AUTH_TOKEN", "")
     if TURSO_AUTH_TOKEN:
-        SQLALCHEMY_ENGINE_OPTIONS = {"connect_args": {"auth_token": TURSO_AUTH_TOKEN}}
+        SQLALCHEMY_ENGINE_OPTIONS = {
+            "connect_args": {"auth_token": TURSO_AUTH_TOKEN},
+            "pool_pre_ping": True,
+            "pool_recycle": 280,
+        }
 
     GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
     GROQ_MODEL = os.environ.get("GROQ_MODEL", "llama-3.3-70b-versatile")
